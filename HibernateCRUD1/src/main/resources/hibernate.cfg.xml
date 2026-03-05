@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>	
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database connection settings -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/inventory
+        </property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Srijan@2468</property>
+
+        <!-- SQL dialect -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQLDialect
+        </property>
+
+        <!-- Show SQL queries -->
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- Auto table creation -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Entity mapping -->
+        <mapping class="com.example.entity.Product"/>
+
+    </session-factory>
+</hibernate-configuration>
